@@ -1,0 +1,17 @@
+
+package com.orangehrm.runner;
+
+import org.junit.runner.RunWith;
+import io.cucumber.junit.Cucumber;
+import io.cucumber.junit.CucumberOptions;
+
+@RunWith(Cucumber.class)
+@CucumberOptions(
+    features = "src/test/resources/features/regression/ValidateLogin.feature",
+    glue = "com.orangehrm.steps",
+    dryRun = false
+    // tags = "@wip3009m"
+)
+public class RegressionRunner {
+
+}
